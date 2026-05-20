@@ -1,0 +1,56 @@
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Título */
+h1 {
+    color: #2c3e50;
+}
+
+/* Inputs */
+input {
+    padding: 10px;
+    margin: 5px;
+    width: 180px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Botón */
+button {
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Efecto hover */
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Contenedor de resultados */
+#resultado {
+    margin-top: 20px;
+    text-align: left;
+    display: inline-block;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Títulos de cada tabla */
+h3 {
+    color: #16a085;
+    margin-bottom: 5px;
+}
